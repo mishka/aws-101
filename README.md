@@ -1,6 +1,6 @@
 # AWS-101
 
-I recently finished the AWS Cloud Practitioner Essentials course on AWS Skill Builder. Amazon has far too many services and products to remember, and as someone who hasn't configured or used any of them yet, it's all too much at once. So I built this as a cheatsheet I can look back at as needed — to quickly see what each service and product does, and which one fits a job.
+I recently finished the AWS Cloud Practitioner Essentials course on AWS Skill Builder. Amazon has far too many services and products to remember, and as someone who hasn't configured or used any of them yet, it's all too much at once. So I built this as a cheatsheet I can look back at as needed — to quickly see what each service and product does, and which one fits a job. I imagine it could be useful for other people who are in the same boat as me!
 
 **Live:** https://mishka.github.io/aws-101/
 
